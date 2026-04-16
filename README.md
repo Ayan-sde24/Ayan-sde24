@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on  <br>ML-integrated full-stack applications using MERN stack and Python  <br><br>👯 I’m looking to collaborate on  <br>Open-source projects in Machine Learning, Web Development, and AI-based systems  <br><br>🤝 I’m looking for help with  <br>Advanced Machine Learning concepts, system design, and scalable architecture  <br><br>🌱 I’m currently learning  <br>Deep Learning, Cloud (AWS/Azure), and advanced DSA  <br><br>💬 Ask me about  <br>MERN stack, Machine Learning basics, API development, and project building  <br><br>⚡ Fun fact  <br>I love turning ML models into real-world web applications
+ML-integrated full-stack applications using MERN stack and Python  <br>Open-source projects in Machine Learning, Web Development, and AI-based systems  <br>Advanced Machine Learning concepts, system design, and scalable architecture  <br>Deep Learning, Cloud (AWS/Azure), and advanced DSA  <br>MERN stack, Machine Learning basics, API development, and project building  <br> love turning ML models into real-world web applications
 
 
 ## 🌐 Socials:
